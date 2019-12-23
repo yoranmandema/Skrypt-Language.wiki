@@ -78,3 +78,15 @@ SingleParameter2(3)
 ->3
 ->3
 ```
+
+## Currying
+Lambda functions allow for currying. The inner lambda functions will have access to the same values of that of the outer function's parameters. Function currying can be useful to manipulate contents in arrays.
+
+```
+CurryAdd = a => b => a + b
+
+CurryAdd(1)(2)
+
+->3
+
+```
